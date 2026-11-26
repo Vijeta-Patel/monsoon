@@ -1,0 +1,5 @@
+# Server: all of these are already in the judge's image.
+numpy
+torch
+fastapi
+uvicorn

@@ -1,0 +1,15 @@
+# climate data stays out of git (repo scan + "no shipped archives" rule)
+data/
+runs/
+*.nc
+*.nc4
+*.zarr
+*.grib
+*.grib2
+*.log
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dashboard/dist/
+.DS_Store

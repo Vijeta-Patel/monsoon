@@ -1,0 +1,4 @@
+# Training only (the server never needs these). The kit wheel comes from the toolkit Release (see README).
+-r requirements.txt
+xarray
+netCDF4
